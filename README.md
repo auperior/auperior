@@ -178,7 +178,7 @@ Motto:
 # 🐍 Contribution Snake
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Auperior/Auperior/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Auperior/Auperior/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
 ---
