@@ -87,7 +87,8 @@ Motto:
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Auperior&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Auperior&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF&cache_seconds=1800" />
+
 
 <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Auperior&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" />
 
