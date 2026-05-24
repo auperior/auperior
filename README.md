@@ -82,15 +82,15 @@ Motto:
 </div>
 
 ---
-
 # 📊 GitHub Statistics
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Auperior&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF&cache_seconds=1800" />
+<img height="180em"
+src="https://github-readme-stats.vercel.app/api?username=Auperior&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF&ring_color=00F7FF&cache_seconds=1800" />
 
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Auperior&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" />
+<img height="180em"
+src="https://github-readme-streak-stats.herokuapp.com/?user=Auperior&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7FF&ring=00F7FF&fire=00F7FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F7FF&sideLabels=00F7FF&dates=AAAAAA" />
 
 </p>
 
@@ -99,7 +99,10 @@ Motto:
 # 📈 Most Used Languages
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Auperior&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" />
+
+<img height="180em"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=Auperior&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF&langs_count=8" />
+
 </p>
 
 ---
@@ -107,7 +110,10 @@ Motto:
 # 📉 Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Auperior&theme=react-dark&bg_color=0D1117&hide_border=true&color=00F7FF&line=00F7FF&point=FFFFFF" />
+
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=Auperior&theme=react-dark&bg_color=0D1117&hide_border=true&color=00F7FF&line=00F7FF&point=FFFFFF&area=true&area_color=00F7FF" />
+
 </p>
 
 ---
@@ -115,10 +121,11 @@ Motto:
 # 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Auperior&theme=algolia&no-frame=true&row=1&column=6" />
-</p>
 
----
+<img
+src="https://github-profile-trophy.vercel.app/?username=Auperior&theme=algolia&no-frame=true&no-bg=true&margin-w=15&column=6" />
+
+</p>
 
 # ⚔️ Cyber Security Toolkit
 
