@@ -1,16 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=250&section=header&text=Auperior&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20Security%20Researcher%20|%20Full%20Stack%20Developer&descAlignY=55&descSize=18"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117,00F7FF&height=300&section=header&text=Auperior&fontSize=75&fontColor=00F7FF&animation=fadeIn&fontAlignY=38&desc=Cyber%20Security%20Researcher%20|%20Full%20Stack%20Developer&descAlignY=55&descSize=20"/>
 </p>
 
-<h1 align="center">Hi 👋, I'm Auperior</h1>
-
-<h3 align="center">
-Cyber Security Researcher • Full Stack Web Developer • Open Source Enthusiast
-</h3>
-
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&duration=2500&color=00F7FF&center=true&vCenter=true&width=900&lines=Cyber+Security+Researcher;Full+Stack+Web+Developer;React+%7C+JavaScript+Developer;Bug+Bounty+Hunter;Linux+Power+User;Building+Cool+Things+Everyday" />
-</p>
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=35&duration=3000&color=00F7FF&center=true&vCenter=true&width=900&lines=Hi+👋,+I'm+Auperior;Cyber+Security+Researcher;Full+Stack+Web+Developer;Bug+Bounty+Hunter;Linux+Power+User;Building+Cool+Things+Everyday" />
+</h1>
 
 ---
 
@@ -18,15 +12,15 @@ Cyber Security Researcher • Full Stack Web Developer • Open Source Enthusias
 
 <img src="https://komarev.com/ghpvc/?username=Auperior&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" />
 
-<img src="https://img.shields.io/github/followers/Auperior?style=for-the-badge&color=00F7FF&labelColor=111111" />
+<img src="https://img.shields.io/github/followers/Auperior?style=for-the-badge&color=00F7FF&labelColor=0D1117" />
 
-<img src="https://img.shields.io/github/stars/Auperior?style=for-the-badge&color=00F7FF&labelColor=111111" />
+<img src="https://img.shields.io/github/stars/Auperior?style=for-the-badge&color=00F7FF&labelColor=0D1117" />
 
 </div>
 
 ---
 
-# 💫 About Me
+# 🌌 About Me
 
 ```yaml
 Name: Auperior
@@ -41,12 +35,13 @@ Specialization:
   - Recon Automation
   - Frontend Development
   - Backend Development
+  - API Security
 
 Currently Learning:
   - Advanced Red Teaming
   - Cloud Security
   - Malware Analysis
-  - API Security
+  - DevOps
 
 Tech Passion:
   "Building secure and modern web applications"
@@ -57,7 +52,7 @@ Motto:
 
 ---
 
-# ⚡ Tech Stack
+# ⚡ Tech Arsenal
 
 <div align="center">
 
@@ -67,7 +62,7 @@ Motto:
 <br><br>
 
 ## 🚀 Frontend Development
-<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind,nextjs,vite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,bootstrap,tailwind,vite&theme=dark" />
 
 <br><br>
 
@@ -82,6 +77,7 @@ Motto:
 </div>
 
 ---
+
 # 📊 GitHub Statistics
 
 <p align="center">
@@ -126,6 +122,8 @@ src="https://github-readme-activity-graph.vercel.app/graph?username=Auperior&the
 src="https://github-profile-trophy.vercel.app/?username=Auperior&theme=algolia&no-frame=true&no-bg=true&margin-w=15&column=6" />
 
 </p>
+
+---
 
 # ⚔️ Cyber Security Toolkit
 
@@ -188,19 +186,22 @@ src="https://github-profile-trophy.vercel.app/?username=Auperior&theme=algolia&n
 <p align="center">
   <img src="https://raw.githubusercontent.com/Auperior/Auperior/output/github-contribution-grid-snake-dark.svg" />
 </p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Auperior/Auperior/output/ocean.gif" />
 </p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Auperior/Auperior/output/random.gif" />
 </p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Auperior/Auperior/output/fire.gif" />
 </p>
 
 ---
 
-# ⚡ Fun Quote
+# 💻 Terminal Life
 
 <div align="center">
 
@@ -221,16 +222,18 @@ while(alive) {
 # ☕ Support Me
 
 <p align="center">
+
 <a href="https://buymeacoffee.com/YOUR_USERNAME">
 <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50"/>
 </a>
+
 </p>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117,00F7FF&height=150&section=footer"/>
 
 # ⚡ BUILD • HACK • SECURE ⚡
 
