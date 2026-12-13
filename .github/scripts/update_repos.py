@@ -1,7 +1,7 @@
-import json, os, re, urllib.request
+import json, os, re, urllib.request, html
 
 USER = "Auperior"
-PER_ROW = 2  # 1 kar do to ek line me ek repo dikhega
+PER_ROW = 2
 
 req = urllib.request.Request(
     f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner&sort=updated",
@@ -11,33 +11,39 @@ req = urllib.request.Request(
     },
 )
 repos = json.load(urllib.request.urlopen(req))
-repos = [r for r in repos if not r["fork"] and r["name"].lower() != USER.lower()]
+repos = [r for r in repos if not r["fork"] and not r["private"]
+         and r["name"].lower() != USER.lower()]
+print(f"Found {len(repos)} public repos")
 
-def card(name):
-    img = (
-        "https://github-readme-stats.vercel.app/api/pin/"
-        f"?username={USER}&repo={name}&theme=tokyonight"
-        "&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF"
-        "&text_color=FFFFFF&border_color=00F7FF&hide_border=false"
-    )
+def card(r):
+    name = html.escape(r["name"])
+    desc = html.escape(r["description"] or "No description yet")
+    lang = html.escape(r["language"] or "—")
     return (
-        f'<td align="center"><a href="https://github.com/{USER}/{name}">'
-        f'<img src="{img}" alt="{name}"/></a></td>'
+        f'<td width="50%" valign="top">'
+        f'<h3><a href="{r["html_url"]}">📁 {name}</a></h3>'
+        f'<p>{desc}</p>'
+        f'<sub>🟦 {lang} &nbsp;|&nbsp; ⭐ {r["stargazers_count"]} &nbsp;|&nbsp; 🍴 {r["forks_count"]}</sub>'
+        f'</td>'
     )
 
 rows = []
 for i in range(0, len(repos), PER_ROW):
-    cells = "".join(card(r["name"]) for r in repos[i:i + PER_ROW])
+    chunk = repos[i:i + PER_ROW]
+    cells = "".join(card(r) for r in chunk)
+    if len(chunk) < PER_ROW:
+        cells += "<td></td>" * (PER_ROW - len(chunk))
     rows.append(f"<tr>{cells}</tr>")
 
-block = '<table align="center">\n' + "\n".join(rows) + "\n</table>" if rows else "<p align='center'>Coming soon...</p>"
+block = ('<table align="center">\n' + "\n".join(rows) + "\n</table>") if rows \
+        else '<p align="center">Coming soon...</p>'
 
 with open("README.md", encoding="utf-8") as f:
     text = f.read()
 
 text = re.sub(
     r"<!--REPOS:START-->.*?<!--REPOS:END-->",
-    f"<!--REPOS:START-->\n{block}\n<!--REPOS:END-->",
+    lambda m: f"<!--REPOS:START-->\n{block}\n<!--REPOS:END-->",
     text,
     flags=re.S,
 )
